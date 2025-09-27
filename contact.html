@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mostafa Yasser</title>
+    <meta name="author" content="Mostafa Yasser">
+    <meta name="description" content="Create design for a Portofolio">
+    <meta name="keywords" content="Portofolio,about,contact,resume>">
+    <link rel="stylesheet" href="x.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/dark.css" />
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
+</head>
+
+<body>
+    <div id="preloader"></div>
+
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="x.html" class="active" aria-current="page">Home</a>
+            <a href="about.html">About</a>
+            <a href="Resume.html">Resume</a>
+            <a href="services.html">Services</a>
+            <div class="dropdown">
+                <a href="#" class="dropbtn">dropdown</a>
+                <div class="dropdown-content">
+                    <a href="#">Link 1</a>
+                    <a href="#">Link 2</a>
+                    <a href="#">Link 3</a>
+                </div>
+            </div>
+            <a href="contact.html" id="">Contact</a>
+        </nav>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <div class="about-title">
+        <h1 class="title">Contact</h1>
+        <p class="content"> Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit. Sed ut
+            perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam
+        </p>
+    </div>
+
+    <section class="contact">
+        <div class="container-contact">
+            <div class="container-contact-left">
+                <div class="left-heading-para">
+                    <h1 class="title">Contact Info</h1>
+                    <p class="content">Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p> 
+                </div>
+
+                <div class="subcontainer-contact-left">
+                    <div class="container1-left">
+                        <div class="icon">
+                            <sl-icon name="geo-alt"></sl-icon>
+                        </div>
+
+                        <div class="content">
+                            <h3>Our Location</h3>
+                            <span>A108 Elmarg Street<br>Cairo, NY </span>
+                        </div>
+                    </div>
+
+                    <div class="container1-left">
+                        <div class="icon">
+                            <sl-icon name="geo-alt"></sl-icon>
+                        </div>
+
+                        <div class="content">
+                            <h3>Our Location</h3>
+                            <span>A108 Elmarg Street<br>Cairo, NY </span>
+                        </div>
+                    </div>
+
+                    <div class="container1-left">
+                        <div class="icon">
+                            <sl-icon name="geo-alt"></sl-icon>
+                        </div>
+
+                        <div class="content">
+                            <h3>Our Location</h3>
+                            <span>A108 Elmarg Street<br>Cairo, NY </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container-contact-right">
+                <h1 class="title">Get In Touch</h1>
+                <p class="content">Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
+                    <form action="" id="form">
+                        
+                            <div class="input-box">
+                                <input type="text" name="" placeholder="Your name" id="demo1">
+                               <p id="msg1" style="color:red;"></p>
+                            </div>
+
+                            <div class="input-box">
+                                <input type="email" name="" placeholder="Your email" id="demo2">
+                                 <p id="msg2" style="color:red;"></p>
+                            </div>
+                
+
+                            <div class="input-box">
+                                <input type="text" placeholder="Subject" name="" id="demo3">
+                                 <p id="msg3" style="color:red;"></p>
+                            </div>
+
+                            <div class="input-box">
+                                <textarea name="" placeholder="message" id="demo4"></textarea>
+                                <p style="color:red;"></p>
+                            </div>
+
+                            <sl-button onclick="fun(event)" variant="text" size="large">Send Message</sl-button>
+
+
+                    </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="x.js"> </script>
+    <script>
+        // Create IntersectionObserver
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");  // fade in
+    } else {
+      entry.target.classList.remove("show"); // remove if you want it to reset
+    }
+  });
+}, { threshold: 0.4 }); // trigger when 20% is visible
+
+// Observe both left & right parts
+observer.observe(document.querySelector(".container-contact-left"));
+observer.observe(document.querySelector(".container-contact-right"));
+    </script>
+</body>
+
+</html>
